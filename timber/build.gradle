@@ -45,7 +45,7 @@ kotlin {
 
 tapmoc {
   java(8)
-  kotlin('2.0.0')
+  kotlin('2.2.0')
   checkDependencies(Severity.ERROR)
 }
 
