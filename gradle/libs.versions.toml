@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 androidTools = "32.5.3" # Update this values in sync with agp.
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 autoService = "1.1.1"
 minSdk = "14"
 compileSdk = "36"
